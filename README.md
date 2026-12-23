@@ -2,7 +2,7 @@
 
 A Eurorack delay module with its feedback path opened up. Patch any effect into the loop, and every repeat passes through it again. The audio path is all analog.
 
-This was my ECE 145 final project at the University of Illinois Urbana-Champaign, by Jet Trommer.
+This was my ECE 145 final project at the University of Illinois Urbana-Champaign.
 
 **Full report:** [finalReport.pdf](finalReport.pdf). It covers the circuit design, simulations, PCB layout, assembly, and debugging. There is also a [plugdata demo](https://youtu.be/MKyxqZMKcls) of the concept.
 
