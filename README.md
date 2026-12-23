@@ -14,14 +14,24 @@ This was my ECE 145 final project at the University of Illinois Urbana-Champaign
 4. **Feedback:** The delayed signal goes out to your effect and back in. A switch includes or bypasses the effect, an LM13700 VCA sets the feedback amount, and clipping diodes keep the loop from running away.
 5. **Mix:** Two voltage-controlled linked mixers, also built on the LM13700, set the dry/wet balance of the effect and of the final output.
 
-## Controls
+<p align="center">
+  <img src="./images/mfpSignalPath.jpg" alt="Signal Path" width="700">
+</p>
+<p align="center"><em>Signal flow through the delay and feedback path</em></p>
 
-| Jack | Knobs and switches |
-| --- | --- |
-| Input | Input gain |
-| Dry/Wet, Rate, Feedback, Effect Dry/Wet (CV) | Offset and CV level for each |
-| Effect In / Effect Out | Feedback routing switch |
-| Output | None |
+## Schematics
+
+**Full schematics:** [finalSchematicV1.pdf](modularFeedbackProcessor\finalSchematicV1.pdf). I used a hierarchical schematic design, separating the design of the main circuit from the voltage-controlled linked mixers.
+
+<p align="center">
+  <img src="./images/mfpSchematic1.png" alt="Schematic Page 1" width="700">
+</p>
+<p align="center"><em>Main schematic</em></p>
+
+<p align="center">
+  <img src="./images/mfpSchematic2.png" alt="Schematic Page 2" width="700">
+</p>
+<p align="center"><em>Linked mixer schematic</em></p>
 
 ## Status
 
@@ -30,6 +40,11 @@ I assembled and debugged one V1 board, and it works, with some clock noise remai
 - The Gerbers in `fab/` are the original order, with the drain and source of Q1 swapped. The PCB file has this fixed.
 - The latest sample-and-hold changes, including swapped LF398 pins 7 and 8, are only in the schematic. The PCB still needs updating.
 - The board does not follow Eurorack mechanical dimensions, and there is no front panel.
+
+<p align="center">
+  <img src="./images/mfpPCB.jpg" alt="First PCB" width="600">
+</p>
+<p align="center"><em>Assembled and debugged V1 board</em></p>
 
 ## Repository Layout
 
